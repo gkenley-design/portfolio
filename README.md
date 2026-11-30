@@ -17,7 +17,7 @@ I'm a senior at the University of Delaware studying finance and fintech, origina
 | Skill | My level (1–5) |
 | --- | --- |
 | Excel | 4 |
-| Python | 1 |
+| Python | 2 |
 | Data visualization | 1 |
 | Machine learning | 1 |
 | Presenting to a team | 3 |
