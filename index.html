@@ -1,11 +1,10 @@
-```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>My first project | Grant Kenley</title>
-<meta name="description" content="Project page by Grant Kenley, finance and FinTech student and future data analyst.">
+<title>Grant Kenley | Portfolio</title>
+<meta name="description" content="Portfolio of Grant Kenley, University of Delaware finance student with a FinTech minor, seeking a data analyst role.">
 <style>
   :root {
     --bg: #f4f7fa;
@@ -32,20 +31,8 @@
   header {
     background: linear-gradient(135deg, #1f3b4d 0%, #2f6f8f 100%);
     color: #fff;
-    padding: 28px 0 48px;
+    padding: 56px 0 48px;
   }
-  .back {
-    display: inline-block;
-    color: #fff;
-    text-decoration: none;
-    font-weight: 600;
-    font-size: .95rem;
-    margin-bottom: 28px;
-    padding: 6px 14px;
-    border: 1px solid rgba(255,255,255,.6);
-    border-radius: 999px;
-  }
-  .back:hover, .back:focus-visible { background: rgba(255,255,255,.15); outline: none; }
   .hero { display: flex; align-items: center; gap: 32px; }
   .hero img {
     width: 160px; height: 160px;
@@ -74,11 +61,14 @@
     padding: 22px 24px;
     margin-bottom: 18px;
   }
-  .card h3 { margin: 0 0 8px; font-size: 1.1rem; color: var(--accent); }
+  .card h3 { margin: 0; font-size: 1.1rem; }
+  .meta { color: var(--muted); font-size: .92rem; margin: 2px 0 10px; }
+  .card ul { margin: 8px 0 0; padding-left: 20px; }
+  .card li { margin-bottom: 6px; }
   .card p { margin: 6px 0 0; }
-  .placeholder { color: var(--muted); font-style: italic; }
 
-  .tags { display: flex; flex-wrap: wrap; gap: 8px; margin: 0; padding: 0; list-style: none; }
+  .tags-title { font-size: .95rem; color: var(--muted); margin: 0 0 10px; font-weight: 600; }
+  .tags { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 22px; padding: 0; list-style: none; }
   .tags li {
     background: var(--accent-soft);
     color: #1f4a62;
@@ -86,6 +76,26 @@
     border-radius: 999px;
     font-size: .92rem;
   }
+
+  .projects { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 18px; }
+  .project {
+    display: block;
+    text-decoration: none;
+    color: inherit;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 24px;
+    transition: transform .15s ease, box-shadow .15s ease, border-color .15s ease;
+  }
+  .project:hover, .project:focus-visible {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 22px rgba(31,59,77,.12);
+    border-color: var(--accent);
+    outline: none;
+  }
+  .project h3 { margin: 0 0 8px; color: var(--accent); font-size: 1.1rem; }
+  .project span { font-size: .92rem; color: var(--muted); }
 
   .contact-btn {
     display: inline-block;
@@ -101,7 +111,7 @@
   footer { text-align: center; color: var(--muted); font-size: .85rem; padding: 40px 20px 32px; }
 
   @media (max-width: 640px) {
-    header { padding: 24px 0 36px; }
+    header { padding: 40px 0 36px; }
     .hero { flex-direction: column; text-align: center; gap: 20px; }
     .hero img { width: 140px; height: 140px; }
     .hero h1 { font-size: 2rem; }
@@ -111,56 +121,122 @@
 </head>
 <body>
 
-<!--
-  NOTE: The text you gave me was your GitHub profile README, which has no project
-  details (no business question, steps, findings, impact or tools). I did not invent
-  any, so each card below holds a placeholder. Replace the grey italic text with your
-  own words.
--->
-
 <header>
-  <div class="wrap">
-    <a class="back" href="../index.html">← Back to my portfolio</a>
-    <div class="hero">
-      <img src="https://github.com/user-attachments/assets/338c9b6b-f701-4252-9f2c-6198c789747f" alt="Portrait of Grant Kenley">
-      <div>
-        <h1>My first project</h1>
-        <p>Grant Kenley · Finance and FinTech student · Future data analyst</p>
-      </div>
+  <div class="wrap hero">
+    <img src="https://github.com/user-attachments/assets/338c9b6b-f701-4252-9f2c-6198c789747f" alt="Portrait of Grant Kenley">
+    <div>
+      <h1>Grant Kenley</h1>
+      <p>Finance student with a FinTech minor, building data-driven analysis and process automation.</p>
     </div>
   </div>
 </header>
 
 <main class="wrap">
 
-  <section id="project">
-    <h2>Project overview</h2>
-
+  <section id="about">
+    <h2>About me</h2>
     <div class="card">
-      <h3>Business question</h3>
-      <p class="placeholder">Add the business question this project answers.</p>
+      <p>I’m a Finance student at the University of Delaware with a FinTech minor, graduating in May 2027, and a Division I student-athlete. I’ve analyzed large transaction datasets and built automated workflows using Excel, VBA, Power Automate and Python-based coursework in machine learning. I’m looking for a data analyst role where I can turn data into actionable insights.</p>
     </div>
+  </section>
+
+  <section id="experience">
+    <h2>Experience</h2>
 
     <div class="card">
-      <h3>What I did</h3>
-      <p class="placeholder">Describe the steps you took.</p>
-    </div>
-
-    <div class="card">
-      <h3>What I found</h3>
-      <p class="placeholder">Add your findings here.</p>
-    </div>
-
-    <div class="card">
-      <h3>Why it matters</h3>
-      <p class="placeholder">Explain why these findings matter.</p>
-    </div>
-
-    <div class="card">
-      <h3>Tools</h3>
-      <ul class="tags">
-        <li>Add your tools here</li>
+      <h3>Global Wealth Management Operations Intern</h3>
+      <div class="meta">UBS · Nashville, Tennessee · June 2026 – August 2026</div>
+      <ul>
+        <li>Analyzed and reconciled 160,000+ wire transfer transactions within Client Cash Management &amp; Disbursements (CCMD), using Excel and VBA to identify discrepancies and surface actionable account adjustments.</li>
+        <li>Built a fully automated Outlook-to-dataset pipeline with Power Automate and a Copilot AI agent, eliminating manual work across multi-step operational workflows.</li>
+        <li>Analyzed large-scale abandoned properties data with UBS proprietary software and advanced VBA and Excel, uncovering recurring patterns to drive process improvements.</li>
+        <li>Built a financial model to evaluate monthly state escheatment accounts for the Abandoned Properties team and developed an SOP for account ledger reconciliation, coordinating with offshore teams to standardize processes.</li>
       </ul>
+    </div>
+
+    <div class="card">
+      <h3>Participant, Financial Markets &amp; Career Development</h3>
+      <div class="meta">Van Buren Advisory LLC · Charlotte, North Carolina · July 2025 – October 2025</div>
+      <ul>
+        <li>Received one-on-one coaching on capital markets, portfolio construction and career development across Sales &amp; Trading, Asset Management and Wealth Management.</li>
+        <li>Analyzed market trends, macroeconomic drivers and asset class behavior to strengthen understanding of equities, fixed income and risk management concepts.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3>Vice President</h3>
+      <div class="meta">AI Venture Club, University of Delaware · July 2026 – Present</div>
+      <ul>
+        <li>Lead club initiatives at the intersection of artificial intelligence and business, contributing to leadership and programming for a student organization focused on applied AI in finance and industry.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3>Director of Alumni Relations</h3>
+      <div class="meta">Delaware Men’s Lacrosse Team · August 2025 – Present</div>
+      <ul>
+        <li>Coordinate alumni engagement initiatives and organize professional events, building long-term relationships with stakeholders across financial services and corporate sectors.</li>
+        <li>Lead professional-level outreach to alumni, facilitating introductions, informational calls and recruiting conversations that expanded career opportunities for teammates.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3>Member</h3>
+      <div class="meta">Delaware Men’s Lacrosse Team · August 2023 – February 2025</div>
+      <ul>
+        <li>Earned an athletic and academic scholarship while balancing Division I athletics with a rigorous finance curriculum, demonstrating discipline and time management.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="education">
+    <h2>Education</h2>
+    <div class="card">
+      <h3>University of Delaware</h3>
+      <div class="meta">Newark, Delaware · May 2027</div>
+      <p>Bachelor of Science, Finance, Minor in FinTech. Student-Athlete. GPA: 3.4.</p>
+      <p><strong>Relevant coursework:</strong> Investments, Capital Markets &amp; Financial Institutions, FinTech and Data Science for Finance, Programming, Advanced Machine Learning for Business Analytics, Financial Management.</p>
+    </div>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <p class="tags-title">Technical</p>
+    <ul class="tags">
+      <li>Microsoft Excel (VBA)</li>
+      <li>Python</li>
+      <li>R</li>
+      <li>Power Automate</li>
+      <li>Microsoft Copilot (AI Agents)</li>
+      <li>Tableau</li>
+      <li>PowerPoint</li>
+      <li>Word</li>
+      <li>UBS Proprietary Systems</li>
+    </ul>
+    <p class="tags-title">Professional</p>
+    <ul class="tags">
+      <li>Financial modeling</li>
+      <li>Capital markets analysis</li>
+      <li>Transaction reconciliation</li>
+      <li>Process automation</li>
+      <li>Data-driven analysis</li>
+      <li>Workflow optimization</li>
+      <li>Cross-functional collaboration</li>
+      <li>Team leadership</li>
+    </ul>
+  </section>
+
+  <section id="projects">
+    <h2>My projects</h2>
+    <div class="projects">
+      <a class="project" href="projects/project-1.html">
+        <h3>My first project</h3>
+        <span>View project →</span>
+      </a>
+      <a class="project" href="projects/project-2.html">
+        <h3>My second project</h3>
+        <span>View project →</span>
+      </a>
     </div>
   </section>
 
@@ -180,4 +256,3 @@
 
 </body>
 </html>
-```
