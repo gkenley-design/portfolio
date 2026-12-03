@@ -1,11 +1,39 @@
+Good news: you already have the two main pieces. You only need one new file, `project-2.html`, and then follow the class steps below.
+
+## What goes where
+
+| File | Where | Code |
+|---|---|---|
+| `index.html` | repo root (same level as README.md) | the first code block I gave you (homepage) |
+| `projects/project-1.html` | `projects` folder | the second code block I gave you |
+| `projects/project-2.html` | `projects` folder | the code below |
+
+## How to get it live (Class 3 workflow)
+
+1. **Issues tab → New issue.** Title it `Turn my résumé into my homepage`, create it, and note the number.
+2. **Code tab → branch button**, type `ai-design`, and create the branch from main.
+3. On the `ai-design` branch, click **+ → Create new file**, name it `index.html`, paste the homepage code, and commit with the message `Add résumé homepage` (directly to `ai-design`).
+4. Click **Compare & pull request**, write `Closes #5` (use your real issue number), and create the pull request. Check **Files changed**, then **Merge pull request → Confirm merge → Delete branch**.
+5. **Project pages:** open `projects/project-1.md` → pencil icon. Rename the file to `project-1.html`, press Ctrl+A, paste the project-1 code, and commit with `Restyle project 1`. Do the same for `project-2.md` → `project-2.html` with the code below, and commit with `Restyle project 2`.
+6. Wait 1–2 minutes, open `https://your-username.github.io/portfolio/`, and hard-refresh (Ctrl+Shift+R, or Cmd+Shift+R on Mac). Click both project cards to check the links.
+
+## Before you commit
+
+- **Project 1 has placeholders.** The text you pasted was your profile README, which has no business question, findings or tools, so I didn't invent any. Replace the grey italic lines with your real project details. Delete the HTML comment at the top of `<body>` in project-1.
+- **Project 2:** do the same, using your real project 2 text. This is the matching page with placeholders.
+- **Check the facts** against your résumé, and use Ctrl+F in the editor to confirm there's no phone number or address (there shouldn't be).
+- **Your hand-in links** will be your site URL and your merged pull request link, as shown in section 5 of the class page.
+
+## project-2.html
+
 ```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Grant Kenley | Portfolio</title>
-<meta name="description" content="Portfolio of Grant Kenley, University of Delaware finance student with a FinTech minor, seeking a data analyst role.">
+<title>My second project | Grant Kenley</title>
+<meta name="description" content="Project page by Grant Kenley, finance and FinTech student and future data analyst.">
 <style>
   :root {
     --bg: #f4f7fa;
@@ -32,8 +60,20 @@
   header {
     background: linear-gradient(135deg, #1f3b4d 0%, #2f6f8f 100%);
     color: #fff;
-    padding: 56px 0 48px;
+    padding: 28px 0 48px;
   }
+  .back {
+    display: inline-block;
+    color: #fff;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: .95rem;
+    margin-bottom: 28px;
+    padding: 6px 14px;
+    border: 1px solid rgba(255,255,255,.6);
+    border-radius: 999px;
+  }
+  .back:hover, .back:focus-visible { background: rgba(255,255,255,.15); outline: none; }
   .hero { display: flex; align-items: center; gap: 32px; }
   .hero img {
     width: 160px; height: 160px;
@@ -62,14 +102,11 @@
     padding: 22px 24px;
     margin-bottom: 18px;
   }
-  .card h3 { margin: 0; font-size: 1.1rem; }
-  .meta { color: var(--muted); font-size: .92rem; margin: 2px 0 10px; }
-  .card ul { margin: 8px 0 0; padding-left: 20px; }
-  .card li { margin-bottom: 6px; }
+  .card h3 { margin: 0 0 8px; font-size: 1.1rem; color: var(--accent); }
   .card p { margin: 6px 0 0; }
+  .placeholder { color: var(--muted); font-style: italic; }
 
-  .tags-title { font-size: .95rem; color: var(--muted); margin: 0 0 10px; font-weight: 600; }
-  .tags { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 22px; padding: 0; list-style: none; }
+  .tags { display: flex; flex-wrap: wrap; gap: 8px; margin: 0; padding: 0; list-style: none; }
   .tags li {
     background: var(--accent-soft);
     color: #1f4a62;
@@ -77,26 +114,6 @@
     border-radius: 999px;
     font-size: .92rem;
   }
-
-  .projects { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 18px; }
-  .project {
-    display: block;
-    text-decoration: none;
-    color: inherit;
-    background: var(--surface);
-    border: 1px solid var(--line);
-    border-radius: var(--radius);
-    padding: 24px;
-    transition: transform .15s ease, box-shadow .15s ease, border-color .15s ease;
-  }
-  .project:hover, .project:focus-visible {
-    transform: translateY(-3px);
-    box-shadow: 0 8px 22px rgba(31,59,77,.12);
-    border-color: var(--accent);
-    outline: none;
-  }
-  .project h3 { margin: 0 0 8px; color: var(--accent); font-size: 1.1rem; }
-  .project span { font-size: .92rem; color: var(--muted); }
 
   .contact-btn {
     display: inline-block;
@@ -112,7 +129,7 @@
   footer { text-align: center; color: var(--muted); font-size: .85rem; padding: 40px 20px 32px; }
 
   @media (max-width: 640px) {
-    header { padding: 40px 0 36px; }
+    header { padding: 24px 0 36px; }
     .hero { flex-direction: column; text-align: center; gap: 20px; }
     .hero img { width: 140px; height: 140px; }
     .hero h1 { font-size: 2rem; }
@@ -123,121 +140,48 @@
 <body>
 
 <header>
-  <div class="wrap hero">
-    <img src="https://github.com/user-attachments/assets/338c9b6b-f701-4252-9f2c-6198c789747f" alt="Portrait of Grant Kenley">
-    <div>
-      <h1>Grant Kenley</h1>
-      <p>Finance student with a FinTech minor, building data-driven analysis and process automation.</p>
+  <div class="wrap">
+    <a class="back" href="../index.html">← Back to my portfolio</a>
+    <div class="hero">
+      <img src="https://github.com/user-attachments/assets/338c9b6b-f701-4252-9f2c-6198c789747f" alt="Portrait of Grant Kenley">
+      <div>
+        <h1>My second project</h1>
+        <p>Grant Kenley · Finance and FinTech student · Future data analyst</p>
+      </div>
     </div>
   </div>
 </header>
 
 <main class="wrap">
 
-  <section id="about">
-    <h2>About me</h2>
+  <section id="project">
+    <h2>Project overview</h2>
+
     <div class="card">
-      <p>I’m a Finance student at the University of Delaware with a FinTech minor, graduating in May 2027, and a Division I student-athlete. I’ve analyzed large transaction datasets and built automated workflows using Excel, VBA, Power Automate and Python-based coursework in machine learning. I’m looking for a data analyst role where I can turn data into actionable insights.</p>
+      <h3>Business question</h3>
+      <p class="placeholder">Add the business question this project answers.</p>
     </div>
-  </section>
-
-  <section id="experience">
-    <h2>Experience</h2>
 
     <div class="card">
-      <h3>Global Wealth Management Operations Intern</h3>
-      <div class="meta">UBS · Nashville, Tennessee · June 2026 – August 2026</div>
-      <ul>
-        <li>Analyzed and reconciled 160,000+ wire transfer transactions within Client Cash Management &amp; Disbursements (CCMD), using Excel and VBA to identify discrepancies and surface actionable account adjustments.</li>
-        <li>Built a fully automated Outlook-to-dataset pipeline with Power Automate and a Copilot AI agent, eliminating manual work across multi-step operational workflows.</li>
-        <li>Analyzed large-scale abandoned properties data with UBS proprietary software and advanced VBA and Excel, uncovering recurring patterns to drive process improvements.</li>
-        <li>Built a financial model to evaluate monthly state escheatment accounts for the Abandoned Properties team and developed an SOP for account ledger reconciliation, coordinating with offshore teams to standardize processes.</li>
+      <h3>What I did</h3>
+      <p class="placeholder">Describe the steps you took.</p>
+    </div>
+
+    <div class="card">
+      <h3>What I found</h3>
+      <p class="placeholder">Add your findings here.</p>
+    </div>
+
+    <div class="card">
+      <h3>Why it matters</h3>
+      <p class="placeholder">Explain why these findings matter.</p>
+    </div>
+
+    <div class="card">
+      <h3>Tools</h3>
+      <ul class="tags">
+        <li>Add your tools here</li>
       </ul>
-    </div>
-
-    <div class="card">
-      <h3>Participant, Financial Markets &amp; Career Development</h3>
-      <div class="meta">Van Buren Advisory LLC · Charlotte, North Carolina · July 2025 – October 2025</div>
-      <ul>
-        <li>Received one-on-one coaching on capital markets, portfolio construction and career development across Sales &amp; Trading, Asset Management and Wealth Management.</li>
-        <li>Analyzed market trends, macroeconomic drivers and asset class behavior to strengthen understanding of equities, fixed income and risk management concepts.</li>
-      </ul>
-    </div>
-
-    <div class="card">
-      <h3>Vice President</h3>
-      <div class="meta">AI Venture Club, University of Delaware · July 2026 – Present</div>
-      <ul>
-        <li>Lead club initiatives at the intersection of artificial intelligence and business, contributing to leadership and programming for a student organization focused on applied AI in finance and industry.</li>
-      </ul>
-    </div>
-
-    <div class="card">
-      <h3>Director of Alumni Relations</h3>
-      <div class="meta">Delaware Men’s Lacrosse Team · August 2025 – Present</div>
-      <ul>
-        <li>Coordinate alumni engagement initiatives and organize professional events, building long-term relationships with stakeholders across financial services and corporate sectors.</li>
-        <li>Lead professional-level outreach to alumni, facilitating introductions, informational calls and recruiting conversations that expanded career opportunities for teammates.</li>
-      </ul>
-    </div>
-
-    <div class="card">
-      <h3>Member</h3>
-      <div class="meta">Delaware Men’s Lacrosse Team · August 2023 – February 2025</div>
-      <ul>
-        <li>Earned an athletic and academic scholarship while balancing Division I athletics with a rigorous finance curriculum, demonstrating discipline and time management.</li>
-      </ul>
-    </div>
-  </section>
-
-  <section id="education">
-    <h2>Education</h2>
-    <div class="card">
-      <h3>University of Delaware</h3>
-      <div class="meta">Newark, Delaware · May 2027</div>
-      <p>Bachelor of Science, Finance, Minor in FinTech. Student-Athlete. GPA: 3.4.</p>
-      <p><strong>Relevant coursework:</strong> Investments, Capital Markets &amp; Financial Institutions, FinTech and Data Science for Finance, Programming, Advanced Machine Learning for Business Analytics, Financial Management.</p>
-    </div>
-  </section>
-
-  <section id="skills">
-    <h2>Skills</h2>
-    <p class="tags-title">Technical</p>
-    <ul class="tags">
-      <li>Microsoft Excel (VBA)</li>
-      <li>Python</li>
-      <li>R</li>
-      <li>Power Automate</li>
-      <li>Microsoft Copilot (AI Agents)</li>
-      <li>Tableau</li>
-      <li>PowerPoint</li>
-      <li>Word</li>
-      <li>UBS Proprietary Systems</li>
-    </ul>
-    <p class="tags-title">Professional</p>
-    <ul class="tags">
-      <li>Financial modeling</li>
-      <li>Capital markets analysis</li>
-      <li>Transaction reconciliation</li>
-      <li>Process automation</li>
-      <li>Data-driven analysis</li>
-      <li>Workflow optimization</li>
-      <li>Cross-functional collaboration</li>
-      <li>Team leadership</li>
-    </ul>
-  </section>
-
-  <section id="projects">
-    <h2>My projects</h2>
-    <div class="projects">
-      <a class="project" href="projects/project-1.html">
-        <h3>My first project</h3>
-        <span>View project →</span>
-      </a>
-      <a class="project" href="projects/project-2.html">
-        <h3>My second project</h3>
-        <span>View project →</span>
-      </a>
     </div>
   </section>
 
